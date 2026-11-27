@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+data/*.db
+build/
+dist/
+*.spec
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/*.db
+.DS_Store
